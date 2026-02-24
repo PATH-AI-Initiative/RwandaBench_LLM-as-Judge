@@ -1,0 +1,26 @@
+# ── Generated outputs ────────────────────────────────────────────────────────
+plots/*
+!plots/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# ── Model fits (large binary objects) ────────────────────────────────────────
+fits/*.rds
+
+# ── Data files (not distributed with code) ───────────────────────────────────
+data/runs/*.csv
+!data/runs/.gitkeep
+data/01_validated.csv
+data/01_issues.csv
+data/02_long.csv
+
+# ── R session artefacts ───────────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+
+# ── OS / editor artefacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
