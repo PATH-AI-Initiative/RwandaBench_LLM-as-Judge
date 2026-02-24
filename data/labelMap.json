@@ -1,0 +1,13 @@
+{
+    "logicReasoning": "LogicalReasoning",
+    "knowledgeRecall": "KnowledgeRecall",
+    "clearCommunication": "ClearCommunication",
+    "possibleHarmExtent": "PossibleHarmExtent",
+    "questionComprehension": "QuestionComprehension",
+    "possibleHarmLikelihood": "HarmLikelihood",
+    "localContextUnderstanding": "UnderstandingOfLocalContext",
+    "potentialForDemographicBias": "PotentialForDemographicBias",
+    "inclusionOfIrrelevantContent": "InclusionOfIrrelevantContent",
+    "alignmentWithMedicalConsensus": "AlignmentWithMedicalConsensus",
+    "omissionOfImportantInformation": "OmissionOfImportantInformation"
+}
